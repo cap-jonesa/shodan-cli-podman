@@ -1,0 +1,14 @@
+services:
+  shodan:
+    build:
+      context: .
+      dockerfile: Containerfile
+    image: docker.io/your-dockerhub-username/shodan-cli:latest
+    stdin_open: true
+    tty: true
+    working_dir: /workspace
+    environment:
+      HOME: /data
+    volumes:
+      - ./data:/data
+      - ${SHODAN_WORKSPACE:-./output}:/workspace

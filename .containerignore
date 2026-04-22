@@ -1,0 +1,11 @@
+.git
+.gitignore
+data
+output
+README.md
+shodan-python-upstream
+vendor/shodan-python/.git
+vendor/shodan-python/.venv-shodan-upstream
+vendor/shodan-python/shodan.egg-info
+vendor/shodan-python/__pycache__
+vendor/shodan-python/tests/__pycache__

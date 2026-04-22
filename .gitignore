@@ -1,0 +1,6 @@
+data/
+output/
+shodan-python-upstream/
+__pycache__/
+*.pyc
+vendor/shodan-python/shodan.egg-info/
